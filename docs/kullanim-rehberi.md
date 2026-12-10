@@ -1,6 +1,8 @@
 # OpenBoard kullanım rehberi
 
-Bu rehber, OpenBoard'un yönetim ekranındaki her özelliği adım adım anlatır. Görüntüler örnek okulun (Erdem Bayazıt Anadolu Lisesi) panosundan alındı. Kendi panonda içerikler farklı olur, düğmeler ve sayfalar aynıdır.
+Bu rehber OpenBoard v0.7.0 sürümüne göredir.
+
+Yönetim ekranındaki her özelliği adım adım anlatır. Görüntüler örnek okulun (Erdem Bayazıt Anadolu Lisesi) panosundan alındı; içerikler ve duyurular örnektir. Kendi panonda içerikler farklı olur, düğmeler ve sayfalar aynıdır.
 
 ## İçindekiler
 
@@ -11,19 +13,23 @@ Bu rehber, OpenBoard'un yönetim ekranındaki her özelliği adım adım anlatı
 5. [İçerikler](#5-i̇çerikler)
 6. [Düzen](#6-düzen)
 7. [Ek kutular](#7-ek-kutular)
-8. [Takvim](#8-takvim)
-9. [Turnuvalar](#9-turnuvalar)
-10. [Müzik](#10-müzik)
-11. [Acil duyuru](#11-acil-duyuru)
-12. [Ayarlar](#12-ayarlar)
-13. [Geçmiş ve geri alma](#13-geçmiş-ve-geri-alma)
-14. [Telefonda kullanım](#14-telefonda-kullanım)
+8. [Kayan yazı](#8-kayan-yazı)
+9. [Takvim](#9-takvim)
+10. [Turnuvalar](#10-turnuvalar)
+11. [Turnuva Masası](#11-turnuva-masası)
+12. [Müzik](#12-müzik)
+13. [Acil duyuru](#13-acil-duyuru)
+14. [Ayarlar](#14-ayarlar)
+15. [Geçmiş ve geri alma](#15-geçmiş-ve-geri-alma)
+16. [Telefonda kullanım](#16-telefonda-kullanım)
 
 Pano, tahtada tam ekran görünen sayfadır:
 
 ![Tahtada görünen pano: üstte saat ve hava durumu, ortada dönen duyuru, sağda okul haberleri, altta hava grafiği, turnuva ve kayan yazı](rehber/pano.png)
 
-Yönetim ekranı ise panoyu hazırladığın yerdir. Sol menüde **Ana sayfa**, **İçerikler**, **Turnuvalar**, **Müzik**, **Düzen**, **Ayarlar** ve **Hakkında** vardır. **Ekle** düğmesi ve **Acil duyuru** her sayfada hazır durur.
+Yönetim ekranı panoyu hazırladığın yerdir. Sol menüde **Ana sayfa**, **İçerikler**, **Turnuvalar**, **Müzik**, **Düzen**, **Ayarlar** ve **Hakkında** vardır. **Ekle** düğmesi ve **Acil duyuru** her sayfada hazır durur.
+
+Birçok ekranda ayrıntılar kapalı gelir. Başlığın yanındaki üçgene basınca açılır. Değiştirdiğin her şey sayfanın altındaki tek **Kaydet** düğmesiyle kaydedilir.
 
 ---
 
@@ -38,48 +44,58 @@ Yönetim ekranı, tahtadaki OpenBoard'a aynı okul ağındaki telefon veya bilgi
 
 ![Giriş ekranı: okul logosu, Şifre alanı ve Giriş yap düğmesi](rehber/giris.png)
 
-**Şifremi unuttum:** Tahta bilgisayarında OpenBoard penceresini aç ve **Şifreyi sıfırla** düğmesini kullan. Şifreni sonradan değiştirmek için [Ayarlar](#12-ayarlar) içindeki **Şifre değiştir** sekmesine bak.
+**Şifremi unuttum:** Tahta bilgisayarında OpenBoard penceresini aç ve **Şifreyi sıfırla** düğmesini kullan. Şifreni sonradan değiştirmek için [Ayarlar](#14-ayarlar) içindeki **Güvenlik ve yedek** grubuna bak.
 
 > İpucu: Adresi telefonunun ana ekranına kısayol olarak ekle, her seferinde karekod okutmana gerek kalmaz.
 
 ## 2. Ana sayfa
 
-Ana sayfa, günlük işlerin başlangıç noktasıdır: yeni duyuru, skor girişi, acil duyuru ve panonun o anki hali.
+Ana sayfa günlük işlerin başlangıç noktasıdır.
 
 1. Soldaki menüden **Ana sayfa**'yı aç.
-2. En üstteki üç düğmeden birini seç: **Duyuru ekle**, **Turnuva skoru gir** veya **Acil duyuru**.
-3. **Duyurular** kutusunda yayındaki duyuruları gör. Birini değiştirmek için **Düzenle**'ye bas.
-4. **Şu an yayında** kutusu, panoda sırayla dönen her şeyi ve bir turun toplam süresini gösterir. **Tümünü gör** seni **İçerikler**'e götürür.
-5. **Yakında bitenler** listesinde süresi dolmak üzere olan içerikler durur. Süre uzatmak için **Süreyi uzat**'a bas; içerik 7 gün daha panoda kalır.
-6. Sağdaki **Pano şu an** kutusu panonun canlı önizlemesidir. **Büyüt**'e basarak tam boy aç.
-7. **Ekran durumu**, tahtanın açık olup olmadığını, hava durumu ve okul haberlerinin son güncellenme saatini gösterir. **Panodan ekran görüntüsü al** düğmesi tahtadan anlık görüntü ister.
+2. **Pano şu an** kutusu panonun bağlı olup olmadığını, son bilgi saatini, kaç içeriğin yayında olduğunu ve dönen içeriklerin sırasını gösterir. Pano bağlı değilse burada "Pano bağlantısı yok" yazar.
+3. **Duyurular** listesinde yayındaki ve taslak duyuruları görürsün. Kalem simgesi duyuruyu düzenlemeye açar.
+4. Sağ üstteki **Duyuru ekle** yeni duyuru formunu açar.
+5. Listenin altındaki **Tüm içerikler** seni [İçerikler](#5-i̇çerikler)'e, **Pano düzeni** [Düzen](#6-düzen)'e götürür.
 
-![Ana sayfa: Duyuru ekle düğmesi, duyuru listesi, canlı pano önizlemesi ve ekran durumu](rehber/ana-sayfa.png)
-
-> İpucu: Sol üstteki **Panoda şu an N içerik dönüyor** yazısı, panonun kaç içerik gösterdiğini bir bakışta söyler.
+![Ana sayfa: Duyuru ekle düğmesi, panonun durumu ve duyuru listesi](rehber/ana-sayfa.png)
 
 ## 3. Duyuru ekleme
 
-Duyuru; başlık, kısa metin ve istersen bir resimden oluşur. Başlığı yazıp yayınlaman yeter, gerisi isteğe bağlıdır.
+Duyuru; başlık, kısa metin ve istersen bir resimden oluşur. Başlığı yazıp kaydetmen yeter, gerisi isteğe bağlıdır.
 
-1. **Ekle**'ye bas (ya da Ana sayfada **Duyuru ekle**'ye), açılan pencerede **Duyuru**'yu seç.
-2. İstersen **Hazır şablon** satırından **Toplantı**, **Sınav**, **Etkinlik** veya **Kayıp eşya**'yı seç; alanlar örnek metinle dolar.
-3. **Başlık** alanına duyurunun adını yaz.
-4. **Açıklama** alanına ayrıntıyı yaz. **Gün ve saat** ile **Yer** alanları duyurunun altında küçük bilgi satırı olarak görünür.
-5. **Ne zaman başlasın** ve **Ne zaman kalksın** ile yayın aralığını seç. Bitiş tarihini boş bırakırsan duyuru sen kaldırana kadar durur.
-6. Resim eklemek için **Resim ekle**'ye bas. Daha önce yüklediğin resimleri **Görsel arşivi ve gösterim süresi** başlığının altından seçebilirsin. Aynı yerden duyurunun ekranda kaç saniye kalacağını da ayarlarsın (3 ile 300 saniye arası).
-7. Duyuru önemliyse **Önemli (kırmızı etiket)** anahtarını aç. **Kayan yazıda da çıksın** anahtarı duyuruyu panonun altındaki kayan yazıya da koyar.
-8. **Duyuru rengi** satırından bir renk seç: **Varsayılan**, **Önemli**, **Lacivert**, **Yeşil**, **Turuncu** veya **Koyu**. Yazı rengi zemine göre kendiliğinden değişir.
-9. Sağdaki önizlemede duyurunun panoda nasıl duracağını gör. **Büyük alan** ve **Köşe** düğmeleri farklı kutu boyutlarını gösterir.
-10. **Yayınla**'ya bas. Hazır değilsen **Taslak olarak kaydet**'i kullan; taslak panoda görünmez.
+1. **Duyuru ekle**'ye bas (ya da soldaki **Ekle** > **Duyuru**).
+2. **Başlık** ve **Açıklama** alanlarını doldur. Sağdaki **Önizleme** duyurunun panoda nasıl duracağını gösterir. **Büyük alan** ve **Köşe** düğmeleri farklı kutu boyutlarını dener.
+3. **Kayıt türü** için **Yayınla** ya da **Taslak** seç. Taslak panoda görünmez.
+4. **Kaydet**'e bas.
 
-![Duyuru ekle formu: başlık, açıklama, tarihler, renk seçimi ve sağda önizleme](rehber/duyuru-ekle.png)
+![Duyuru ekle formu: başlık, açıklama, Yayınla ve Taslak seçimi, sağda önizleme](rehber/duyuru-ekle.png)
 
-Resimli bir duyuruda ek ayarlar belirir: **Görsel yeri** (üstte, altta, solda, sağda, arka planda) ve **Görselin kapladığı alan** kaydırıcısı. **Kadraj** bölümünde resmin hangi kısmının görüneceğini çerçeveyi sürükleyerek seçersin; **Yakınlaştırma** kaydırıcısı ve **Ortala** düğmesi de oradadır.
+İki bölüm kapalı gelir:
 
-![Resimli duyuru: kadraj çerçevesi, görsel yeri seçenekleri ve önizleme](rehber/duyuru-gorsel.png)
+- **Zamanlama ve kayan yazı**: **Ne zaman başlasın** ve **Ne zaman kalksın** alanları yayın aralığını belirler. Bitişi boş bırakırsan duyuru sen kaldırana kadar durur. **Kayan yazıda da çıksın** anahtarı duyuruyu panonun altındaki kayan yazıya da koyar.
+- **Görünüm**: **Şablon seç** (Toplantı, Sınav, Etkinlik, Kayıp eşya), **Gün ve yer**, **Resim ekle**, **Görsel arşivi ve gösterim süresi**, **Önemli (kırmızı etiket)** anahtarı ve **Duyuru rengi** burada durur.
 
-> İpucu: Metin uzunsa önizlemeye bak. Pano küçük kutuda uzun metni keser, kısa cümle her ekranda daha okunur.
+![Zamanlama ve Görünüm bölümleri açık: tarihler, resim ekleme, önemli anahtarı ve renk seçimi](rehber/duyuru-ayrinti.png)
+
+**Tarih seçici**
+
+Tarih ve saat alanları aynı seçiciyi kullanır.
+
+1. Alana bas. Seçici açılır.
+2. Üstten ayı ve yılı, sonra günü seç. Saat de gerekiyorsa **Saat** alanını doldur.
+3. **Seç**'e bas. Seçtiğin gün, **Seç**'e basana kadar forma yazılmaz.
+4. **Bugün** bugünü seçer, **Temizle** tarihi siler, ✕ vazgeçer.
+
+![Tarih seçici: ay ve yıl listeleri, gün tablosu, saat alanı, Bugün, Temizle ve Seç düğmeleri](rehber/tarih-secici.png)
+
+**Kaydedilmemiş değişiklik**
+
+Formu doldurup kaydetmeden başka sayfaya geçmeye çalışırsan OpenBoard sorar: **Düzenlemeye dön**, **Değişiklikleri bırak** ya da **Kaydet ve devam et**. Tarayıcı sekmesini kapatırken de uyarır. Bu uyarı tüm düzenleme ekranlarında aynıdır.
+
+![Kaydedilmemiş değişiklikler var penceresi: üç seçenek](rehber/kaydedilmemis-uyari.png)
+
+> İpucu: Metin uzunsa önizlemeye bak. Pano küçük kutuda uzun metni küçültür, kısa cümle her ekranda daha okunur.
 
 ## 4. Fotoğraf, video, YouTube ve sunu ekleme
 
@@ -99,10 +115,7 @@ Duyuru yazmadan doğrudan görsel, video, YouTube bağlantısı ya da sunu da ek
 
 ![Resim ya da video ekleme penceresi: dosya bırakma alanı](rehber/ekle-resim.png)
 
-Yüklediğin resim ya da videoyu **İçerikler** sayfasından **Düzenle** ile açarsın. Orada:
-
-- **Kadraj**: Resmin ya da videonun hangi kısmının görüneceğini çerçeveyi sürükleyerek seçersin. **Yakınlaştırma** ile çerçeveyi küçültür, **Ortala** ile ortaya alırsın. **Resim panoda nasıl dursun?** satırında **Tamamı görünsün** ya da **Kutuyu doldursun** seçilir.
-- **Video kırpma**: **Başlangıç (saniye)** ve **Bitiş (saniye)** ile videonun hangi kısmının oynayacağını belirlersin. **Önizle** seçili kısmı oynatır, **Tamamını oynat** kırpmayı kaldırır. **Sesli çalsın** anahtarı video sesini açar.
+Yüklediğin resim ya da videoyu [İçerikler](#5-i̇çerikler) sayfasından açıp düzenlersin. Videoda ses, fon müziği ve görünme zamanı da orada ayarlanır.
 
 **YouTube videosu**
 
@@ -117,7 +130,7 @@ Yüklediğin resim ya da videoyu **İçerikler** sayfasından **Düzenle** ile a
 1. **Sunu**'yu seç.
 2. PowerPoint (`.pptx`, `.ppt`), ODP ya da PDF dosyasını kutuya bırak. OpenBoard dosyayı sayfa sayfa resme çevirir.
 3. Yükleme bitince **Bitti**'ye bas.
-4. **İçerikler**'de sunuyu bul. Her sayfanın kaç süre kalacağını sunu satırında ayarlarsın: tek bir süre yaz (saniye ya da dakika) ya da **Sayfa sayfa ayarla** ile her sayfaya ayrı süre ver. Boş bıraktığın sayfa genel süreyi kullanır.
+4. **İçerikler**'de sunuyu bul. Her sayfanın kaç süre kalacağını sunu satırında ayarlarsın: tek bir süre yaz ya da sayfa sayfa ayrı süre ver. Boş bıraktığın sayfa genel süreyi kullanır.
 
 ![Sunu ekleme penceresi: dosya bırakma alanı ve animasyon uyarısı](rehber/ekle-sunu.png)
 
@@ -125,95 +138,96 @@ Yüklediğin resim ya da videoyu **İçerikler** sayfasından **Düzenle** ile a
 
 ## 5. İçerikler
 
-İçerikler, panoya koyduğun her şeyin deposudur: duyurular, resimler, videolar, YouTube bağlantıları, sunular ve turnuvalar. Sıra buradaki sıradır.
+İçerikler, panoya koyduğun her şeyin listesidir: duyurular, resimler, videolar, YouTube bağlantıları, sunular ve turnuvalar. Dosyaların kendisi **İçerik deposu**ndadır.
+
+**Liste**
 
 1. Soldaki menüden **İçerikler**'i aç.
-2. Üstteki etiketlerle listeyi süz: **Panoda**, **Taslak**, **Zamanı gelecek**, **Süresi geçmiş**. Her etiketin yanında kaç içerik olduğu yazar.
-3. **Ara** kutusuna içeriğin adından bir parça yaz; liste anında daralır.
-4. Sırayı değiştirmek için içeriği tutup sürükle ya da satırdaki yukarı ve aşağı oklarını kullan. Pano içerikleri bu sırayla gösterir.
-5. **Panoda göster** anahtarı içeriği silmeden panodan çıkarır ve geri koyar.
-6. Satırın altındaki **Değiştir** bağlantısı gösterim zamanını açar: **Her zaman**, **Şu tarihler arası** veya **Belirli gün ve saatler**.
-7. İçeriği değiştirmek için **Düzenle**'ye bas. **Sil** içeriği kaldırır; basmadan önce emin ol.
-8. **Kullanıldığı yerler** satırı, içeriklerin hangi kutuda döndüğünü gösterir. **Düzen'de düzenle** bağlantısı seni o kutuya götürür.
+2. Soldaki açılır listeyle durumu süz: **Tümü**, panoda olanlar, taslaklar, zamanı gelecekler, süresi geçmişler.
+3. **Ara** kutusuna içeriğin adından bir parça yaz; liste daralır.
+4. Satırın sağında içeriğin durumu yazar (**Panoda**, **Taslak**). Satırın üstüne basınca içerik düzenlemeye açılır.
+5. **Kullanıldığı yerler** satırındaki **Düzen'de düzenle** bağlantısı seni ilgili kutuya götürür.
 
-![İçerikler sayfası: durum etiketleri, Ara kutusu, sürüklenebilir içerik satırları](rehber/icerikler.png)
+![İçerikler sayfası: durum süzgeci, arama kutusu ve içerik satırları](rehber/icerikler.png)
 
-![Bir içeriğin gösterim zamanı seçeneği açık: Her zaman, Şu tarihler arası, Belirli gün ve saatler](rehber/icerik-zaman.png)
+**İçeriği düzenleme**
 
-![Ara kutusuna turnuva yazınca yalnız eşleşen içerikler kalır](rehber/icerik-ara.png)
+Bir satıra basınca **İçeriği düzenle** ekranı açılır. Fotoğraf ve videoda şu bölümler vardır:
 
-> İpucu: Duyuruyu silmek yerine **Panoda göster** anahtarını kapat. Gelecek yıl aynı duyuruyu yeniden yazmak zorunda kalmazsın.
+- **İçerik adı** ve kapalı **Dosyalar** bölümü: dosya ekleyip çıkarır, sıralar, her dosyaya süre verirsin.
+- **Ses**: **Videonun kendi sesi** anahtarı video sesini açar ve kapatır. Sesli video oynarken fon müziği tamamen durur, video bitince kaldığı yerden devam eder.
+- **Fon müziği**: **Yok**, **Kütüphaneden seç** (Müzik sayfasındaki parçalar) ya da **Dosya yükle**. Fon müziği yalnız bu içerik ekrandayken çalar.
+- **Ne zaman görünsün**: **Her zaman**, **Teneffüslerde**, **Ders sırasında** ya da **Belirli saatler**. **Teneffüslerde**'yi seçince hangi teneffüslerde görüneceğini (**Hepsi** ya da tek tek **1. teneffüs · 09:10** gibi) işaretlersin. Liste zil saatlerinden gelir; önce [zil saatlerini](#14-ayarlar) girmen gerekir.
+- **Diğer ayarlar**: kadraj, video kırpma ve tarih aralığı gibi ayrıntılar.
+- **Kaydet**: hepsini birlikte kaydeder.
+
+![İçerik düzenleme: Videonun kendi sesi, fon müziği seçenekleri ve teneffüs seçimi](rehber/icerik-duzenle.png)
+
+**İçerik deposu**
+
+1. **İçerikler** sayfasında **İçerik deposu**'na bas.
+2. **Dosya yükle** ile yeni dosya ekle. Aynı anda yüklediğin dosyalar bir grup olarak birlikte bulunur.
+3. **Dosya ara** kutusuna dosya adından bir parça yaz.
+4. Tarih listesinden **Bugün**, **Bu hafta**, **Bu ay** ya da **Tarih aralığı** seçerek eklenme tarihine göre süz. **En yeni önce** ve **En eski önce** sırayı değiştirir.
+5. Dosyaya basınca ayrıntısı açılır: nerede kullanıldığı, boyutu, eklenme zamanı. Bir içerikte kullanılan dosya silinemez; önce o içerikten çıkar.
+
+![İçerik deposu: dosya adıyla arama sonucu](rehber/icerik-deposu-ara.png)
+
+![İçerik deposu: dosya listesi, tarih süzgeci ve sıralama](rehber/icerik-deposu.png)
+
+> İpucu: Duyuruyu silmek yerine **Taslak** yap. Gelecek yıl aynı duyuruyu yeniden yazmak zorunda kalmazsın.
 
 ## 6. Düzen
 
 Düzen, panonun ekranda nasıl bölündüğünü belirler: hangi kutu nerede, ne kadar büyük, ne zaman görünür. Her kutu saat, hava, dönen içerik gibi ayrı bir parçadır.
 
-![Düzen sayfası: panonun küçük hali, altında kutu listesi](rehber/duzen.png)
+![Düzen sayfası: panonun küçük hali ve Seçili kutu seçimi](rehber/duzen.png)
 
-**Kutu ekleme ve yerleştirme**
+**Kutu seçme ve ekleme**
 
 1. Soldaki menüden **Düzen**'i aç.
-2. **+ Kutu ekle**'ye bas ve listeden bir kutu seç. Kutu, ilk boş yere konur. Boş yer yoksa "Yeterli boş alan yok" uyarısı çıkar; önce başka bir kutuyu kaldır ya da küçült.
-3. Kutuyu taşımak için önizlemede tutup sürükle. Boyutlandırmak için kenarındaki ok tutamaçlarını (yatay, dikey, köşe) sürükle.
-4. Hazır bir düzenle başlamak için **Hazır düzen** menüsünden **Ortada taşan logo** ya da **Bar içinde logo**'yu seç.
-5. **Varsayılana dön** düzeni okulun başlangıç düzenine çevirir. Bu, taslağı değiştirir; **Yayınla**'ya basana kadar panoya yansımaz.
+2. Önizlemede bir kutuya bas ya da sağdaki **Seçili kutu** listesinden seç. Kutunun ayarları sağda açılır.
+3. Kutuyu taşımak için önizlemede sürükle. Boyutlandırmak için kenarındaki ok tutamaçlarını sürükle.
+4. **+ Kutu ekle** yeni kutu ekler. Boş yer yoksa "Yeterli boş alan yok" uyarısı çıkar; önce başka bir kutuyu kaldır ya da küçült.
+5. **Hazır düzen** menüsü hazır bir düzenle başlamanı sağlar. **Varsayılana dön** okulun başlangıç düzenini getirir.
+6. Kutuyu düzenden çıkarmak için panelin altındaki **Kaldır**'a bas.
 
-![+ Kutu ekle menüsü açık: kutu türleri listesi](rehber/duzen-kutu-ekle.png)
+![+ Kutu ekle menüsü: kutu türleri](rehber/duzen-kutu-ekle.png)
 
-![Hazır düzen menüsü: Ortada taşan logo ve Bar içinde logo](rehber/duzen-hazir.png)
+**Dönen içerik kutusu**
 
-**Kutu paneli**
+Seçili kutu **Dönen içerik** ise **Bu kutuda sırayla gösterilenler** listesi görünür.
 
-Önizlemede bir kutuya tıklayınca altta o kutunun paneli açılır. Panelde üç sütun vardır.
+1. **Tüm içerikler** panodaki bütün içerikleri İçerikler sayfasındaki sırayla gösterir. **Seçtiklerim** yalnız seçtiklerini gösterir.
+2. **Seçtiklerim**'de her satırda küçük resim, ad, sıra okları, süre ve ✕ vardır. Sırayı okla ya da sürükleyerek değiştirir, süreye basıp saniyeyi yazarsın. Videoda süre "Sonuna kadar" olarak görünür.
+3. **Tümünü göster** listenin tamamını açar (uzun listede kısa bir bölüm görünür).
+4. **İçerik ekle** üç seçenek sunar: **İçeriklerden seç**, **Depodan seç** ve **Modül seç**.
+5. **Konum ve boyut** kapalı bölümü kutunun yerini ve boyutunu sayıyla verir.
+6. **Görünüm** altındaki **Görünme zamanı** kutunun ne zaman görüneceğini belirler: **Her zaman**, **Teneffüslerde**, **Öğle arasında**, **Ders sırasında** ya da **Belirli saatler**. Bu seçenekler [zil saatlerine](#14-ayarlar) bağlıdır.
 
-1. **İçerik**: Kutunun neyi göstereceği. **Dönen içerik** kutusunda iki seçenek vardır: **Tüm içerikler** (panodaki bütün içerikleri İçerikler sayfasındaki sırayla gösterir) ve **Seçtiklerim**. **Seçtiklerim**'de kutuda dönecek içerikleri seçer, sırasını okla ya da sürükleyerek değiştirir ve her birine süre (sn) yazarsın. Satırın sağındaki ✕ içeriği o kutudan çıkarır.
-2. **Boyut**: **Küçük**, **Orta**, **Büyük** ya da **Varsayılan**. Hangi boyutların çıktığı kutuya göre değişir. Elle ayarlamak için **Gelişmiş · konum ve boyut**'u aç.
-3. **Görünüm**: **Ne zaman görünsün** seçenekleri. Aşağıda anlatılıyor.
+![Dönen içerik kutusunun paneli: Seçtiklerim listesi, İçerik ekle, Konum ve boyut, Görünüm](rehber/duzen-kutu-paneli.png)
 
-Kutuyu düzenden çıkarmak için panelin altındaki **Kaldır**'a bas.
-
-![Dönen içerik kutusunun paneli: Seçtiklerim listesi, Boyut ve Görünüm](rehber/duzen-kutu-paneli.png)
-
-**Zamana göre görünme**
-
-**Ne zaman görünsün** altındaki seçenekler kutunun hangi saatlerde görüneceğini belirler:
-
-- **Her zaman**: Kutu sürekli görünür.
-- **Teneffüslerde**: Zil saatlerindeki teneffüslerde görünür.
-- **Öğle arasında**: Yalnız öğle arasında görünür.
-- **Ders sırasında**: Yalnız ders saatlerinde görünür.
-- **Belirli saatler**: Başlangıç ve bitiş saati yazarsın.
-
-Bu seçenekler [Ayarlar](#12-ayarlar) içindeki **Zil saatleri**'ne bağlıdır.
-
-![Belirli saatler seçili: başlangıç ve bitiş saati alanları](rehber/duzen-zaman.png)
+![İçerik ekle seçenekleri: İçeriklerden seç, Depodan seç, Modül seç](rehber/duzen-icerik-ekle.png)
 
 **Önizleme saati**
 
-Kutuların belirli bir saatte nasıl görüneceğini denemek için **Önizleme saati** satırında **Saat seç**'e bas ve bir saat yaz. Önizleme o saate göre çizilir. **Şimdi** gerçek saate döner. Bu yalnız önizlemedir, panoyu etkilemez.
+Kutuların belirli bir saatte nasıl görüneceğini denemek için **Önizleme saati** satırında **Saat seç**'e bas ve saati yaz. **Şimdi** gerçek saate döner. Bu yalnız önizlemedir, panoyu etkilemez.
 
-![Önizleme saati: Saat seç ile bir saat yazma alanı](rehber/duzen-onizleme-saati.png)
+**Kaydetme**
 
-**Kaydet ve yayınla**
+Düzeni değiştirince başlığın yanında "Taslak · yayınlanmamış değişiklik var" yazar. **Kaydet** düzeni kaydeder ve panoya gönderir; pano birkaç saniye içinde yeni düzeni gösterir. Kaydetmeden başka sayfaya geçersen OpenBoard sorar.
 
-1. Düzeni değiştirince başlığın yanında "Taslak · yayınlanmamış değişiklik var" yazar.
-2. **Kaydet (taslak)** değişikliği saklar ama panoya göndermez. İşin yarım kaldıysa kullan.
-3. **Yayınla** düzeni panoya gönderir. Pano birkaç saniye içinde yeni düzeni gösterir.
-
-> İpucu: Büyük bir değişiklikten önce **Kaydet (taslak)** ile ilerle, önizlemede kontrol et, sonra **Yayınla**'ya bas. Yanlış olursa [Geçmiş](#13-geçmiş-ve-geri-alma) sayfasından önceki düzene dönersin.
+> İpucu: Yanlış kaydettiysen [Geçmiş](#15-geçmiş-ve-geri-alma) sayfasından önceki düzene dönersin.
 
 ## 7. Ek kutular
 
-Ek kutular, kendi verini girdiğin kutulardır. Verinin girildiği yer **Düzen** sayfasındaki kutu panelidir.
+Ek kutular, kendi verini girdiğin kutulardır. Veriyi **Düzen** sayfasında kutuyu seçince açılan panelde girersin.
 
-1. **Düzen**'i aç, **+ Kutu ekle**'ye bas ve ek kutuyu seç. Kutu önizlemede belirir ve paneli açılır.
-2. **İçerik** sütununda satırları doldur. Yeni satır için **Satır ekle**, silmek için **Satırı sil**'e bas.
-3. **Verileri kaydet**'e bas. Veriler hemen kaydedilir.
-4. Kutuyu panoda görmek için **Yayınla** ile düzeni de yayınla.
+1. **Düzen**'i aç, **+ Kutu ekle**'ye bas ve ek kutuyu seç.
+2. Kutunun panelinde **İçerik** altındaki satırları aç ve doldur. Satır eklemek ve silmek için panelin düğmelerini kullan.
+3. **Kaydet**'e bas. Düzenle birlikte kutunun verisi de panoya gider.
 
-![Sınav takvimi kutusu önizlemede, altında satır düzenleyici](rehber/ek-kutu-genel.png)
-
-Kutular şunlardır:
+![Nöbetçi öğretmenler kutusunun paneli: satır açılınca Ad, Yer ve Gün alanları](rehber/ek-kutu-genel.png)
 
 | Kutu | Ne gösterir | Satırda doldurduğun alanlar |
 |---|---|---|
@@ -224,246 +238,254 @@ Kutular şunlardır:
 | Etkinlik takvimi | Yaklaşan okul etkinlikleri | Ad / başlık, Tarih, Saat (isteğe bağlı), Yer |
 | Başarılarımız | Öğrenci başarıları | Ad / başlık, Derece, Sınıf, Metin, Fotoğraf (isteğe bağlı) |
 | Doğum günleri | Doğum günü olanlar | Ad / başlık, Tarih |
-| Fotoğraf galerisi | Dönen fotoğraflar | Ad / başlık, Fotoğraf |
+| Foto ve video galerisi | Dönen fotoğraflar ve videolar | Ad / başlık, Fotoğraf ya da video |
 | Karekod | Bir bağlantının karekodu | Bağlantı, Başlık |
 
-**Nöbetçi öğretmenler:** Her satıra bir öğretmen, nöbet yeri ve günü yaz.
+Tarih alanları yalnız gün seçer; yukarıdaki [tarih seçici](#3-duyuru-ekleme) kullanılır. Fotoğraflar İçerik deposundan seçilir. Depoda fotoğraf yoksa önce [İçerikler](#5-i̇çerikler) sayfasından yükle. Uzun sözler küçük kutularda küçülür; kısa söz yaz ya da kutuyu büyüt.
 
-![Nöbetçi öğretmenler kutusunun paneli](rehber/ek-nobet.png)
+Veri girmen gerekmeyen kutular da vardır: **Saat ve tarih**, **Üst bar ve logo**, **Anlık hava**, **24 saat hava**, **Okul haberleri**, **Ders zili** (veriyi **Ayarlar > Zil saatleri**'nden alır) ve **Kayan yazı**. Müzik kutusu çalma listesini [Müzik](#12-müzik) sayfasından alır.
 
-**Sınav takvimi:** Tarih alanına takvim simgesiyle gün ve saat seç.
+## 8. Kayan yazı
 
-![Sınav takvimi kutusunun paneli](rehber/ek-sinav.png)
+Kayan yazı, panonun altında akan tek satırlık şerittir. Neyin akacağını kaynak kaynak seçersin.
 
-**Geri sayım:** Bir tarihe kalan süreyi gösterir. Karne günü ya da tatil gibi bir tarih için kullan.
+1. **Düzen**'de **Kayan yazı** kutusunu seç. Yoksa **+ Kutu ekle** > **Kayan yazı ekle**.
+2. **Kaynaklar** listesinde her kaynağın anahtarını aç ya da kapat: **Duyurular**, **Okul haberleri**, **Nöbetçi öğretmenler**, **Yaklaşan sınavlar**, **Etkinlikler**, **Doğum günleri** ve **Hava**.
+3. Sıralamak için satırı sürükle ya da yukarı ve aşağı oklarını kullan. Şerit kaynakları bu sırayla akıtır.
+4. **Elle yazılan metinler** altında **Metin ekle** ile kendi cümleni ekle. Her metni ayrı ayrı kapatıp silebilirsin.
+5. **Önizleme** şeritte şu an akacak metni gösterir.
+6. **Kaydet**'e bas.
 
-![Geri sayım kutusunun paneli](rehber/ek-geri-sayim.png)
+![Kayan yazı kutusunun paneli: kaynak anahtarları, sıralama okları, elle yazılan metinler ve önizleme](rehber/kayan-yazi.png)
 
-**Günün sözü:** Uzun sözler küçük kutularda kısalır, kısa söz seç ya da kutuyu büyüt.
+Duyurunun şeritte çıkması için duyuruda **Kayan yazıda da çıksın** anahtarı açık olmalıdır. Hiçbir kaynak metin üretmiyorsa şerit panoda görünmez. Okul haberleri kapalıysa ve başka kutu da haber kullanmıyorsa OpenBoard haberleri hiç çekmez.
 
-![Günün sözü kutusunun paneli](rehber/ek-soz.png)
-
-**Etkinlik takvimi:** Tarih, istersen saat ve yer yaz.
-
-![Etkinlik takvimi kutusunun paneli](rehber/ek-etkinlik.png)
-
-**Başarılarımız:** Fotoğrafı depodan seçersin. Depoda fotoğraf yoksa önce **İçerikler** sayfasından yükle.
-
-![Başarılarımız kutusunun paneli](rehber/ek-basari.png)
-
-**Doğum günleri:** Ad ve doğum tarihini yaz. Kutu o gün doğum günü olanı gösterir.
-
-![Doğum günleri kutusunun paneli](rehber/ek-dogum-gunu.png)
-
-**Fotoğraf galerisi:** Fotoğraflar depodan seçilir. **Küçük resimleri göster** anahtarı galerinin altına küçük resim şeridi koyar.
-
-![Fotoğraf galerisi kutusunun paneli](rehber/ek-galeri.png)
-
-**Karekod:** **Bağlantı** alanına okul sitesi ya da form adresini yaz, **Başlık** alanına karekodun altında görünecek yazıyı gir. Karekodu öğrenci ya da veli telefonuyla okutur.
-
-![Karekod kutusunun paneli: Bağlantı ve Başlık alanları](rehber/ek-karekod.png)
-
-Veri girmen gerekmeyen kutular da vardır: **Saat ve tarih**, **Üst bar ve logo**, **Anlık hava**, **24 saat hava**, **Okul haberleri**, **Ders zili** (veriyi **Ayarlar > Zil saatleri**'nden alır) ve **Kayan yazı**. **Müzik kutusu** çalma listesini [Müzik](#10-müzik) sayfasından alır.
-
-> İpucu: Kutu paneline girmeden önce **Satır ekle** ile bir örnek satır yaz, önizlemede kutunun nasıl göründüğüne bak, sonra gerçek veriyi gir.
-
-## 8. Takvim
+## 9. Takvim
 
 Takvim, hangi içeriğin hangi gün ve saatte panoda olduğunu tek bakışta gösterir. Çakışmaları ve gereğinden uzun dönüşleri buradan yakalarsın.
 
-1. **Ayarlar**'ı aç, **Yayın takvimi** sekmesine bas.
-2. Üstteki **Hafta** ve **Ay** düğmeleriyle görünümü seç. ‹ ve › oklarıyla önceki ve sonraki döneme geç, **Bu hafta** ile bugüne dön.
-3. Her satır bir kutudur (**Dönen içerik**, **Turnuva**, **Kayan yazı** gibi). Satırdaki çubuklar içeriklerin hangi günlerde ve saatlerde göründüğünü gösterir.
-4. Kırmızı sütun bugündür.
-5. **Bir turun süresi** satırı, o günkü içerik dönüşünün kaç dakika sürdüğünü gösterir.
-6. Sayfanın altındaki uyarılara bak: **Önemli duyuru çakışması** bir günde üç ya da daha fazla önemli duyuru olduğunda, **Tur süresi** dönüş çok uzadığında uyarır.
+1. **Ayarlar**'ı aç, **Pano** grubunda **Yayın takvimi**'ni seç.
+2. **Hafta** ve **Ay** düğmeleriyle görünümü seç. ‹ ve › oklarıyla önceki ve sonraki döneme geç, **Bu hafta** ile bugüne dön. **Takvim başlangıcı** alanından gün seçebilirsin.
+3. Her satır bir kutudur (**Dönen içerik**, **Turnuva**, **Kayan yazı** gibi). Çubuklar içeriklerin hangi günlerde ve saatlerde göründüğünü gösterir. Kırmızı sütun bugündür.
+4. **Bir turun süresi** satırı, o günkü içerik dönüşünün kaç dakika sürdüğünü gösterir.
+5. En alttaki uyarılar **Önemli duyuru çakışması**nı (bir günde üç ya da daha fazla önemli duyuru) ve **Tur süresi**ni (dönüş çok uzadığında) bildirir.
 
 ![Yayın takvimi: haftalık görünüm, kutulara göre içerik çubukları ve tur süresi](rehber/takvim.png)
 
 > İpucu: Tur 2 dakika 30 saniyeyi geçerse izleyen kişi aynı duyuruyu görmek için çok bekler. Gereksiz içeriği kaldır ya da sürelerini kısalt.
 
-## 9. Turnuvalar
+## 10. Turnuvalar
 
-Turnuva sayfası, okulda yapılan maçların fikstürünü oluşturur ve skorları panoda gösterir. Skor girdikçe tablo kendiliğinden ilerler.
-
-![Turnuvalar sayfası: kayıtlı turnuvalar, takım sayısı ve durum](rehber/turnuvalar.png)
+OpenBoard'da turnuvayı iki yoldan kurarsın. Okul içi küçük bir turnuvayı bu sayfadan kurup skorunu burada girersin. Daha kapsamlı bir turnuvayı (gruplar, fikstür, gol krallığı) hocanın bilgisayarındaki Turnuva Masası programıyla yönetip panoya gönderirsin; bunu [Turnuva Masası](#11-turnuva-masası) bölümü anlatır.
 
 **Turnuva oluşturma**
 
 1. Soldaki menüden **Turnuvalar**'ı aç ve **+ Yeni turnuva**'ya bas.
-2. **1. Tür** adımında bir tür seç:
-   - **Tek eleme**: Kaybeden elenir, kazanan bir üst tura geçer.
-   - **Çift eleme**: İki yenilgiyle elenme; gerektiğinde final tekrarı.
-   - **Lig**: Her takım diğerleriyle karşılaşır.
-   - **Grup + eleme**: Grup maçlarından sonra eleme şeması.
-3. **Devam**'a bas.
+2. **1. Tür** adımında bir tür seç: **Tek eleme**, **Çift eleme**, **Lig** ya da **Grup + eleme**. **Devam**'a bas.
 
 ![Turnuva türü seçimi: Tek eleme, Çift eleme, Lig, Grup + eleme](rehber/turnuva-tur.png)
 
-4. **2. Takımlar ve kura** adımında **Başlık** alanına turnuvanın adını yaz.
-5. Takım adlarını yaz. Yeni takım için **+ Takım ekle**'ye bas, sırayı değiştirmek için ⠿ tutamacından sürükle, bir takımı çıkarmak için ✕'e bas.
-6. Takımları rastgele sıralamak için **Karıştır (kura çek)**'e bas. Elle yazdığın sıra korunur, kura isteğe bağlıdır.
-7. **Devam**'a bas.
+3. **2. Takımlar ve kura** adımında turnuvanın adını ve takımları yaz. Yeni takım için **+ Takım ekle**, sırayı değiştirmek için ⠿ tutamacı, çıkarmak için ✕ kullanılır. **Karıştır (kura çek)** takımları rastgele sıralar. **Devam**'a bas.
 
 ![Takımlar ve kura adımı: başlık, takım listesi ve Karıştır (kura çek)](rehber/turnuva-takim.png)
 
-8. **3. Kontrol** adımında turnuva adını, takım sayısını ve ilk karşılaşmaları kontrol et.
-9. Her şey doğruysa **Yayınla**'ya bas. Yanlış varsa **Geri** ile düzelt.
+4. **3. Kontrol** adımında ad, takım sayısı ve ilk karşılaşmaları kontrol et. Doğruysa **Yayınla**'ya bas. Yanlış varsa **Geri** ile düzelt.
 
 ![Kontrol adımı: turnuva özeti ve ilk karşılaşmalar](rehber/turnuva-kontrol.png)
 
 **Skor girme**
 
-1. **Turnuvalar** sayfasında turnuvanın yanındaki **Skor gir**'e bas. (Ana sayfadaki **Turnuva skoru gir** de buraya götürür.)
-2. Maçın takımlarının yanındaki **−** ve **+** düğmeleriyle skoru yaz.
-3. Maç tarihi ve saati için **Tarih** ve **Saat** alanlarını doldur. Saati silmek için **Saati sil**'e bas.
-4. Maçın yanındaki **Kaydet**'e bas. Maç kaydedilince "✓ Kaydedildi" yazar ve kazanan bir üst tura geçer.
-5. Sağdaki **Canlı pano önizlemesi** ve **Aşama ilerlemesi** kutusundan turnuvanın durumunu izle.
+1. **Turnuvalar** sayfasında turnuvanın satırındaki **Skor gir**'e bas.
+2. Turlar başlıklı bölümlerdir. Sıradaki tur açık gelir; biten ve henüz başlamayan turlar kapalıdır. Bir tura basınca açılır.
+3. Maçın iki skor kutusuna sayıyı yaz. İstersen maçın tarih ve saatini de gir.
+4. Sayfanın altındaki tek **Kaydet**'e bas. Hangi maçlar kaydedilmediyse o maç hata mesajında belirtilir. Elemede iki takımın skoru eşit olamaz.
+5. Biten bir maçın sonucunu değiştirirsen, sonraki turlar etkilendiği için OpenBoard önce onay ister.
+6. Sağdaki **Pano önizlemesi** turnuvanın panoda nasıl göründüğünü gösterir.
 
-![Skor girme ekranı: tur tur maçlar, skor düğmeleri ve canlı pano önizlemesi](rehber/turnuva-skor.png)
+![Skor girme ekranı: tur tur maçlar, skor kutuları, tek Kaydet ve pano önizlemesi](rehber/turnuva-skor.png)
 
 **Kutuda gösterim**
 
-Turnuvanın panoda nasıl görüneceğini iki yerden ayarlarsın: skor ekranındaki **Pano görünümü** bölümünden ya da **Düzen**'de **Turnuva** kutusunun panelinden.
+Turnuvanın panoda nasıl görüneceği, kutuya aittir. **Düzen**'de **Turnuva** kutusunu seçip **Hangi turnuva** listesinden turnuvayı seç. **En son turnuva** seçili kalırsa kutu hep en yeni turnuvayı gösterir. **Turnuvalar için ortak görünüm** altındaki seçenekler (ağaç, liste, yaklaşan maçlar, son sonuçlar) o kutudaki turnuvalar için geçerlidir. İki kutuda aynı turnuvayı farklı biçimde gösterebilirsin; birini değiştirmek ötekini etkilemez.
 
-1. **Hangi turnuva** listesinden turnuvayı seç. **En son turnuva** seçili kalırsa kutu hep en yeni turnuvayı gösterir.
-2. **Ana gösterim** için birini seç: **Ağaç** (lig ve grup turnuvalarında **Tablo**), **Turlara göre liste** ya da **Yaklaşan maçlar listesi**.
-3. **Bölümler** altında **Yaklaşan maçlar**, **Son sonuçlar** ve (lig ile grup turnuvalarında) **Lig tablosu** anahtarlarıyla kutuya ek bölüm ekle.
-4. **Tur adlarını göster** anahtarı Çeyrek final, Yarı final gibi başlıkları açar ve kapatır.
-5. **Maç tarihi** için **Otomatik**, **Her zaman göster** ya da **Gizle**'yi seç.
+> İpucu: Ağaç görünümü küçük kutuda sıkışır. Kutu küçükse liste, büyükse ağaç seç.
 
-![Düzen'de Turnuva kutusunun paneli: Hangi turnuva, Ana gösterim ve Bölümler](rehber/duzen-turnuva-kutu.png)
+## 11. Turnuva Masası
 
-> İpucu: Ağaç görünümü küçük kutuda sıkışır. Kutu küçükse **Turlara göre liste**, büyükse **Ağaç** seç.
+Turnuva Masası, turnuvayı yönetmek için ayrı bir programdır: tek bir HTML dosyası olarak gelir, internet gerekmez. Turnuvayı hocanın bilgisayarında kurarsın; OpenBoard'a gönderince panoda görünür. Skoru değiştirdikçe yeniden gönderirsin.
 
-## 10. Müzik
+Okuldaki örnekte **9-10 karışık** ve **11-12 karışık** gruplar aynı turnuvadadır. Gruptan çıkan takımlar eleme ağacına geçer ve birbirleriyle oynar. Bu, OpenBoard'a tek turnuva ve tek yedek dosyası olarak gider.
 
-Müzik sayfası, panodan teneffüslerde ve istediğin saat aralıklarında müzik çalmanı sağlar. Çalma sesi tahtadaki bilgisayardan çıkar.
+**Hazırlık (yönetimde, bir kez)**
 
-![Müzik sayfası: Teneffüs müziği sekmesi, çalma listesi ve zamanlama](rehber/muzik.png)
+1. **Turnuvalar** sayfasının üstündeki **Turnuva Masası** bölümüne bak.
+2. **Turnuva Masası'nı indir**'e bas. İnen `TurnuvaMasasi.html` dosyasını turnuvayı yönetecek bilgisayara (örneğin beden eğitimi hocasının bilgisayarı) gönder.
+3. **OpenBoard adresi** alanında tahtanın okul ağındaki adresi yazar. Birden fazla adres çıkıyorsa tahtayla hocanın bilgisayarının ortak olduğu ağı seç.
+4. **Anahtar üret**'e bas. Yayın anahtarı ve **Bağlantı bilgisi** üretilir. **Bağlantıyı kopyala**'ya bas (ya da karekodu kullan).
+5. Anahtarın tamamı yalnız üretildiği oturumda görünür. Sayfayı yenilersen anahtarı yeniden görmek için **Yenile**'ye basman gerekir. **İptal et** anahtarı geçersiz kılar; panodaki son turnuva silinmez.
 
-**Teneffüs müziği**
+![Yönetimde Turnuvalar sayfası: Turnuva Masası bölümü, anahtar, karekod ve gelen turnuvalar](rehber/turnuva-masasi-yonetim.png)
 
-1. Soldaki menüden **Müzik**'i aç, **Teneffüs müziği** sekmesinde kal.
-2. **Çalma listesi**'ne MP3 ya da M4A dosyalarını bırak ya da tıklayıp seç. Ad, sanatçı ve kapak resmi dosyadan okunur.
-3. Parçaları tutup sürükleyerek sırala. **Sırayla** liste sırasıyla, **Karışık** karıştırarak çalar. İkisinde de her teneffüste kaldığı yerden devam eder.
-4. **Zamanlama** kutusunda **Teneffüslerde çal** anahtarını aç. Öğle arasında da çalsın istersen **Öğle arasında da çal**'ı aç.
-5. **Paz**, **Pzt**, **Sal**, **Çar**, **Per**, **Cum**, **Cmt** düğmeleriyle müziğin çalacağı günleri seç.
-6. **Ses** kaydırıcısıyla ses düzeyini ayarla. Ders başlamadan önce ses kısılır.
-7. **Kaydet**'e bas.
-8. **Panoda şimdi** kutusunda **Çal**, **Sonraki** ve **Durdur** düğmeleriyle çalmayı deneyebilirsin.
+**Hocanın bilgisayarında**
+
+1. `TurnuvaMasasi.html` dosyasını tarayıcıda aç (çift tıkla). Gruplarını, takımlarını, fikstürünü ve skorlarını burada girersin. Turnuva bilgisayarda otomatik kaydedilir.
+2. Üstteki **Grup aşaması** sekmesinde grupları ve takımları, **Fikstür oluştur** ile maçları hazırla. Gruplar bitince **Çıkan takımları eleme ağacına aktar**'a basarsan, gruptan çıkanlar **Eleme ağacı** sekmesine geçer.
+
+![Turnuva Masası programı: Grup aşaması, Eleme ağacı, Oyuncular sekmeleri ve Panoya yayınla düğmesi](rehber/turnuva-masasi-program.png)
+
+3. Panoya göndermek için üstteki **Bağlantı**'ya bas. **Bağlantı bilgisi** kutusuna yönetimden kopyaladığın bilgiyi yapıştır. Adres ve anahtar kendiliğinden dolar.
+4. **Bağlantıyı dene**'ye bas. "Bağlantı hazır" yazarsa yoluna girmiştir.
+5. İlk gönderimde ve sonrakilerde **Panoya yayınla**'ya bas. Kapatmak için **Kapat**'a bas.
+
+![Panoya bağlan penceresi: Bağlantı bilgisi, Pano adresi, anahtar, Bağlantıyı dene ve Panoya yayınla](rehber/turnuva-masasi-baglanti.png)
+
+Skor girdikçe **Panoya yayınla**'ya yeniden basarsın; pano turnuvanın son halini alır.
+
+**Ağ çalışmazsa: yedek dosyası**
+
+1. Turnuva Masası'nda **Yedeği indir**'e bas. `turnuva-yedek-….json` adlı tek bir dosya iner. Bütün turnuva bu dosyadadır.
+2. Dosyayı USB bellekle ya da mesajla yönetim yapan kişiye ilet.
+3. Yönetimde **Turnuvalar** sayfasının altındaki **Dosyadan yükle** bölümünde **Yedek dosyası**'nı seç. Turnuvanın adı, takım sayısı ve oynanan maç sayısı görünür.
+4. **Nereye kaydedilsin?** listesinde ilk yüklemede **Yeni turnuva olarak ekle** çıkar. Sonraki yüklemelerde **Mevcut turnuvayı güncelle**'yi seç; böylece panoda ikinci bir turnuva oluşmaz.
+5. **Yükle**'ye bas. Dosya panodakinden eskiyse OpenBoard açıkça onay ister.
+
+![Dosyadan yükle: yedek dosyasının özeti, hedef seçimi, Vazgeç ve Yükle düğmeleri](rehber/turnuva-masasi-dosya.png)
+
+**Panoda gösterme**
+
+Yönetimde **Gelen turnuvalar** altında yayınlar listelenir. Panoda görünmesi için bir kutuya bağlamak gerekir.
+
+1. **Düzen**'i aç, **Turnuva** kutusunu seç (yoksa **+ Kutu ekle**).
+2. **Hangi turnuva** listesinden gelen turnuvayı seç. Liste **Turnuva Masası** ve **OpenBoard** diye ikiye ayrılır.
+3. **Seçili kutunun görünümleri** listesine görünüm ekle, **Kaldır** ile çıkar, okla sırala. Görünümler sırayla döner. Kullanabileceklerin: **Grup tabloları**, **Fikstür**, **Eleme ağacı**, **Gol krallığı**, **Gol sıralaması**, **Cezalı oyuncular**, **Takım istatistikleri**, **Kart ve fair-play**, **Bugünün maçları**, **Sıradaki maçlar**, **Son sonuçlar**, **Grup liderleri** ve **Şampiyon**. Boş kalan görünüm, veri gelene kadar atlanır.
+4. **Görünüm süresi (saniye)**, **Maç tarihi** ve **Fikstür** seçenekleriyle ayrıntıyı ayarla. **Kaydet**'e bas.
+
+Görünümler kutuya aittir. Aynı turnuvayı iki kutuya koyup birinde grup tablosunu, ötekinde eleme ağacını gösterebilirsin.
+
+![Düzen'de Turnuva kutusunun paneli: Hangi turnuva, Seçili kutunun görünümleri ve ayarlar](rehber/duzen-turnuva-kutu.png)
+
+![Panoda Turnuva Masası görünümleri: grup tablosu, eleme ağacı, sıradaki maç, son sonuç ve grup lideri](rehber/pano-turnuva-masasi.png)
+
+**Okulda dikkat edilecekler**
+
+- Hocanın bilgisayarı ile tahta **aynı okul ağında** olmalı. Misafir ağı ve kablosuz ağ ayrıysa bağlantı kurulmaz.
+- Güvenlik duvarı ya da okul filtresi tahtaya gelen bağlantıyı kesebilir. **Panoya ulaşılamadı** uyarısı çıkarsa tahtanın açık olduğunu, adresi ve güvenlik duvarını kontrol et.
+- Tahtanın adresi (IP) değişirse bağlantı kopar. Yönetimde yeni **OpenBoard adresi**ni görüp **Bağlantıyı kopyala** ile yeni bağlantı bilgisini hocaya ver. Mümkünse tahtaya sabit adres tanımlat.
+- Chrome, yerel ağdaki adrese bağlanmadan önce izin sorabilir. **İzin ver**'i seç.
+- Yayın alındısı tahtanın açık olduğunu göstermez; yalnız bilginin OpenBoard'a ulaştığını gösterir.
+
+## 12. Müzik
+
+Müzik sayfası, panodan teneffüslerde ve istediğin saat aralıklarında müzik çalmanı sağlar. Ses tahtadaki bilgisayardan çıkar. İki liste vardır: **Müzik kutusu** (teneffüs müziği) ve **Fon müziği**.
+
+![Müzik sayfası: Müzik kutusu ve Fon müziği listeleri, çalma ayarları](rehber/muzik.png)
+
+**Müzik kutusu**
+
+1. Soldaki menüden **Müzik**'i aç, **Müzik kutusu**'nu seç.
+2. **Parça yükle** ile MP3 ya da M4A dosyalarını ekle. Ad, sanatçı ve süre listede görünür. **Dinle** parçayı bu cihazda dener.
+3. Parçaları ↑ ve ↓ ile sırala, **Çıkar** ile listeden çıkar.
+4. **Ne zaman çalsın** altından teneffüsleri seç (aşağıya bak).
+5. **Diğer ayarlar**'da günleri, çalma sırasını (**Sırayla** ya da **Karışık**), ses düzeyini ve panodaki müzik düğmesini ayarlarsın.
+6. En alttaki **Kaydet**'e bas. Liste ve zamanlama birlikte kaydedilir.
+7. **Panoda şimdi** bölümünde **Çal**, **Sonraki** ve **Durdur** düğmeleriyle çalmayı deneyebilirsin.
 
 **Fon müziği**
 
-Fon müziği, teneffüs dışında belirlediğin saat aralıklarında çalan sakin müziktir.
+Fon müziği, teneffüs müziğinden ayrı tutulan sakin müzik listesidir.
 
-1. **Fon müziği** sekmesini aç.
-2. Parçaları yükle ve **Fon müziği açık** anahtarını aç.
-3. **Saat aralığı ekle**'ye bas, başlangıç ve bitiş saatini yaz. İstediğin kadar aralık ekleyebilirsin.
-4. Çalacağı günleri seç ve **Kaydet**'e bas.
-5. Teneffüs müziği başlayınca fon müziği kısılıp susar.
+1. **Fon müziği**'ni seç, parçaları yükle ve **Fon müziği açık** anahtarını aç.
+2. **Ne zaman çalsın** altında iki yol vardır: **Teneffüslerde** ya da **Saat aralığında** (**Sabah başlangıcı** ve **Akşam bitişi**).
+3. **Kaydet**'e bas.
 
-![Fon müziği sekmesi: parça listesi, Fon müziği açık anahtarı ve saat aralığı](rehber/muzik-fon.png)
+**Hangi teneffüslerde çalsın**
 
-> İpucu: Müzik kutusunu panoda göstermek istersen **Düzen**'e **Müzik kutusu** ekle. Kutu çalan parçayı, kapağı ve sıradakileri gösterir.
+**Teneffüslerde**'yi seçince zil saatlerinden gelen liste açılır: **Hepsi** ya da **1. teneffüs · 09:10**, **2. teneffüs · 10:00** gibi tek tek seçim. Liste boşsa önce [zil saatlerini](#14-ayarlar) gir.
 
-## 11. Acil duyuru
+![Fon müziği: Teneffüslerde seçili, teneffüs listesi ve saat sınırları](rehber/muzik-fon.png)
 
-Acil duyuru, tüm panonun yerine geçer ve yazdığın metni bütün ekranda gösterir. Yalnız acil durumlarda kullan.
+Sesli video ya da ders başlangıcı gelince müzik kendiliğinden susar.
 
-1. **Acil duyuru** düğmesine bas. Düğme sol menüde, Ana sayfada ve telefonda her yerde bulunur.
-2. **Acil duyuru metni** alanına mesajı yaz ya da **Hazır cümleler**'den birini seç.
-3. **Ne kadar kalsın** satırından süreyi seç: **5 dk**, **15 dk**, **30 dk**, **1 saat** ya da **Elle kapatılana kadar**.
-4. Sağdaki **Canlı acil pano önizlemesi**nde duyurunun nasıl görüneceğine bak.
-5. **Acil duyuruyu aç**'a bas. Duyuru birkaç saniye içinde bütün ekranı kaplar.
-6. Durum geçince **Acil duyuruyu kapat**'a bas. Süre seçtiysen duyuru kendiliğinden kalkar.
+> İpucu: Müzik kutusunu panoda göstermek istersen **Düzen**'e müzik kutusunu ekle. Pano kenarında müzik düğmesi çıkar, dokununca panel açılır, 30 saniye dokunulmazsa kapanır.
 
-![Acil duyuru: metin alanı, hazır cümleler, süre seçenekleri ve canlı önizleme](rehber/acil.png)
+## 13. Acil duyuru
 
-> İpucu: Acil duyuru yayındayken pano normal içeriği göstermez. Süreyi gereğinden uzun seçme.
+Acil duyuru tüm panonun yerine geçer ve yazdığın metni bütün ekranda gösterir. Yalnız acil durumlarda kullan.
 
-## 12. Ayarlar
+1. **Acil duyuru** düğmesine bas. Düğme sol menüde ve telefonda üst çubukta durur.
+2. **Mesaj** alanına metni yaz. Sağdaki **Pano önizlemesi** duyurunun nasıl görüneceğini gösterir.
+3. **Kapalı** ya da **Yayında**'yı seç. **Yayında** yapınca duyuru panoyu kaplar.
+4. **Diğer ayarlar** altında uyarı sesini ve bitiş zamanını seçersin. Bitiş vermezsen duyuru sen kapatana kadar durur.
+5. **Kaydet**'e bas. OpenBoard yayına almadan önce tam metni gösterip onay ister.
+6. Durum geçince **Kapalı** seçip **Kaydet**'e bas.
 
-Ayarlar, okulun bilgilerini, zil saatlerini, tahtanın çalışma saatlerini, şifreyi ve yedeği toplar. Üstte sekmeler vardır: **Okul**, **Zil saatleri**, **Tahta saatleri**, **Sistem**, **Yayın takvimi**, **Geçmiş**, **Şifre değiştir**, **Yedek**. **Yayın takvimi** ve **Geçmiş** ayrı bölümlerde anlatılır ([Takvim](#8-takvim), [Geçmiş](#13-geçmiş-ve-geri-alma)).
+![Acil duyuru: Mesaj alanı, Kapalı ve Yayında seçimi, canlı önizleme](rehber/acil.png)
 
-**Okul**
+> İpucu: Acil duyuru yayındayken pano normal içeriği göstermez. Bitiş zamanı vermeyi unutma.
 
-1. **Okul bilgileri** altında **Okul adı**, **İl**, **İlçe** alanlarını doldur. Ad panonun üst barında görünür.
-2. **İnternet sitesi / haber kaynağı** alanına okul sitesinin adresini yaz. **Önizle** ile haberlerin geldiğini kontrol et. Okul haberleri bu adresten alınır.
-3. **Hava durumu konumu** için **Enlem, boylam** yaz ya da adresi yazıp **Adresten bul**'a bas.
-4. **Özel ad sözlüğü ve gösterim süresi** başlığı, özel adların panoda nasıl yazılacağını ve ne kadar süre kalacağını ayarlamak içindir.
-5. **Okul logosu** kutusunda **Logoyu değiştir** ile PNG, JPG, SVG ya da WEBP yükle (en çok 2 MB, kare görsel en iyisi). **Varsayılana dön** logoyu sıfırlar.
-6. **Kaydet**'e bas.
+## 14. Ayarlar
 
-![Ayarlar, Okul sekmesi: okul bilgileri, hava durumu konumu ve logo](rehber/ayar-okul.png)
+Ayarlar dört grupta toplanır: **Okul ve saatler**, **Pano**, **Sistem** ve **Güvenlik ve yedek**. Sağ üstteki **Geçmiş** düğmesi [geçmiş](#15-geçmiş-ve-geri-alma) sayfasını açar. Her sekmede kendi **Kaydet** düğmesi vardır.
 
-**Zil saatleri**
+**Okul ve saatler**
 
-1. **Zil saatleri** sekmesinde **Hafta içi** programını doldur: her ders için **Başlangıç** ve **Bitiş**.
-2. **Sonraki teneffüs** süresi kendiliğinden hesaplanır.
-3. Yeni ders için **+ Ders ekle**, bir dersi silmek için **Sil**'e bas.
-4. Cuma günü farklıysa **Cuma programı ekle**'ye bas ve **Cuma** sekmesini doldur.
-5. **Kaydet**'e bas.
+*Okul bilgisi:* **Okul adı**, **İl** ve **İlçe** ilk açılışta görünür. **Diğer ayarlar** altında okul sitesi (haberlerin kaynağı), **Hava durumu konumu**, **Özel ad sözlüğü ve gösterim süresi** ve **Okul logosu** vardır. Logoyu seçmek yalnız dosyayı hazırlar; **Kaydet**'e basana kadar pano değişmez.
 
-Bu saatler, **Teneffüslerde**, **Öğle arasında** ve **Ders sırasında** seçeneklerinin ve ders zili kutusunun dayanağıdır.
+![Ayarlar, Okul bilgisi sekmesi: okul adı, il ve ilçe](rehber/ayar-okul.png)
 
-![Zil saatleri sekmesi: ders başlangıç ve bitiş saatleri](rehber/ayar-zil.png)
+*Zil saatleri:* **Hafta içi** ve **Cuma** düğmeleriyle iki program tutarsın. Her dersin satırı kapalıdır: ders adı, saat aralığı ve sonraki teneffüs süresi yazar. Satırı açınca başlangıç ve bitişi değiştirirsin. **+ Ders ekle** yeni ders ekler. Cuma günü farklıysa **Cuma programı ekle**'ye bas. **Teneffüslerde**, **Öğle arasında** ve **Ders sırasında** seçenekleri ile müzik bu saatlere bağlıdır.
 
-**Tahta saatleri**
+![Zil saatleri sekmesi: hafta içi dersleri ve teneffüs süreleri](rehber/ayar-zil.png)
 
-1. **Tahta saatleri** sekmesinde **Genel ses düzeyi** kaydırıcısıyla panonun sesini ayarla.
-2. **Pano açılış saati** ve **Pano kapanış saati** alanlarına tahtanın açık kalacağı saatleri yaz.
-3. **Gelişmiş** başlığını aç. Burada video dönüştürücü, LibreOffice ve Poppler programlarının yolları durur (**Video dönüştürücü yolu**, **LibreOffice yolu**, **Poppler pdftoppm yolu**, **Poppler pdfinfo yolu**). Video ve sunu dönüşümü çalışmıyorsa yolları buraya elle yaz.
-4. **Kaydet**'e bas.
+*Tahta saatleri:* **Genel ses düzeyi** kaydırıcısı panonun sesini ayarlar. Tahtanın açılış ve kapanış saatlerini bu sayfadan değil, tahta bilgisayarındaki OpenBoard uygulamasının Ayarlar bölümünden değiştirirsin. **Gelişmiş** altında video dönüştürücü, LibreOffice ve Poppler programlarının yolları durur; video ve sunu dönüşümü çalışmıyorsa yolları buraya yaz.
 
-![Tahta saatleri sekmesi: ses düzeyi, açılış ve kapanış saati](rehber/ayar-tahta.png)
+![Tahta saatleri sekmesi: genel ses düzeyi ve pano önizlemesi](rehber/ayar-tahta.png)
+
+**Pano**
+
+Bu grup [Yayın takvimi](#9-takvim)ni içerir.
 
 **Sistem**
 
-**Sistem** sekmesinde **Ek programlar** (**Yeniden ara** ile eksik programları tekrar arar), **Güncelleme** (**Güncellemeleri denetle**) ve **Masaüstüne kısayol ekle** düğmeleri vardır. Güncelleme ve kısayol düğmeleri yalnız masaüstü uygulamasında çalışır.
+**Ek programlar** altında video dönüştürücü, LibreOffice ve Poppler'ın bulunup bulunmadığı görünür; **Yeniden ara** tekrar arar. **Güncelleme** ve **Günlükler** altındaki düğmeler (**Güncellemeleri denetle**, **Masaüstüne kısayol ekle**, günlükler) yalnız tahtadaki masaüstü uygulamasında çalışır.
 
-**Şifre değiştir**
+![Sistem sekmesi: ek programlar, güncelleme ve günlükler](rehber/ayar-sistem.png)
 
-1. **Şifre değiştir** sekmesini aç.
-2. **Eski şifre** alanını, sonra iki kez **Yeni şifre** alanını doldur.
-3. **Şifreyi değiştir**'e bas.
+**Güvenlik ve yedek**
 
-![Şifre değiştir sekmesi: eski şifre, yeni şifre ve tekrar alanları](rehber/ayar-sifre.png)
+*Şifre değiştir:* **Mevcut şifre**, **Yeni şifre** ve **Yeni şifre (tekrar)** alanlarını doldurup **Kaydet**'e bas. İki yeni şifre uyuşmazsa alanın altında uyarı çıkar.
 
-**Yedek ve geri yükleme**
+![Şifre değiştir sekmesi: mevcut şifre, yeni şifre ve tekrar alanları](rehber/ayar-sifre.png)
 
-1. **Yedek** sekmesinde **Yedeği indir**'e bas. İçerikler, ayarlar ve medya tek dosya olarak iner. Dosyayı güvenli bir yerde sakla.
-2. **Son yedek** satırı en son alınan yedeğin zamanını gösterir. **Otomatik haftalık yedek** anahtarı açıksa sunucu haftada bir yedek alır ve yedekler klasöründe saklar.
-3. Geri yüklemek için **Geri yükle** kutusuna daha önce indirdiğin yedek dosyasını bırak ya da tıklayıp seç.
+*Yedek:* **Yedeği indir** içerikleri, ayarları ve medyayı tek dosya olarak indirir. **Son yedek** satırı en son yedeğin zamanını gösterir. **Otomatik haftalık yedek** anahtarını açıp **Kaydet**'e basarsan sunucu haftada bir yedek alır. Geri yüklemek için **Geri yükle** kutusuna yedek dosyasını bırak; yüklemeden önce yedeğin tarihi, okulu ve içerik sayısı görünür.
 
 ![Yedek sekmesi: Yedeği indir, otomatik haftalık yedek ve Geri yükle](rehber/ayar-yedek.png)
 
 > Dikkat: Geri yükleme geri alınamaz. Mevcut içerikler, medya ve ayarlar yedekteki verilerle değişir. Yüklemeden önce güncel bir yedek al.
 
-## 13. Geçmiş ve geri alma
+## 15. Geçmiş ve geri alma
 
-Geçmiş, panoda yapılan her değişikliği tarih sırasıyla listeler ve yanlış yapılanı geri almanı sağlar.
+Geçmiş, yönetimde yapılan değişiklikleri tarih sırasıyla listeler ve yanlış yapılanı geri almanı sağlar.
 
-1. **Ayarlar**'ı aç, **Geçmiş** sekmesine bas.
-2. **Tümü**, **Duyuru**, **Medya**, **Turnuva** ya da **Düzen** etiketiyle listeyi süz.
-3. Kayıtlar güne göre gruplanır. Her kayıtta ne olduğu ve saati yazar. İçerik değişikliklerinde **Önce** ve **Sonra** değerleri de görünür.
-4. Geri dönmek istediğin kaydın yanındaki **Geri al**'a bas.
-5. Liste uzunsa en altta **Daha fazla göster**'e bas.
+1. **Ayarlar**'ı aç, sağ üstteki **Geçmiş**'e bas.
+2. **Tür** listesi ve **Tarih** alanıyla kayıtları süz.
+3. Kayıtlar güne göre gruplanır; her satırda saat ve yapılan işlem yazar. Satırı açınca ayrıntısı ve **Geri al** düğmesi görünür.
+4. Liste 20'şer kayıt gelir. Daha eskileri için en alttaki **Daha fazla göster**'e bas.
 
-![Geçmiş sayfası: kategori etiketleri ve Geri al düğmeli kayıtlar](rehber/gecmis.png)
+![Geçmiş sayfası: tür ve tarih süzgeci, güne göre kayıtlar](rehber/gecmis.png)
 
-> İpucu: Düzeni bozduysan **Düzen** etiketini seç ve **Düzen yayınlandı** kaydından önceki duruma dön.
+> İpucu: Düzeni bozduysan türü düzen olarak süz, **Düzen yayınlandı** kaydından önceki duruma dön.
 
-## 14. Telefonda kullanım
+## 16. Telefonda kullanım
 
 Yönetim ekranı telefon ekranına uyar. Duyuru eklemek, skor girmek ve acil duyuru vermek için tahtanın başına gitmen gerekmez.
 
 1. Telefonundan yönetim adresini aç ve şifrenle gir (bkz. [Yönetime giriş](#1-yönetime-giriş)).
 2. Alttaki çubukta **Ana sayfa**, **Ekle**, **İçerikler** ve **Daha fazla** düğmeleri durur. Üstte **Acil duyuru** her zaman görünür.
-3. **Ekle**'ye bas, **Duyuru**'yu seç, başlığı yaz ve **Yayınla**'ya bas.
+3. **Duyuru ekle**'ye bas, başlığı yaz ve **Kaydet**'e bas.
 4. **Daha fazla** menüsü **Turnuvalar**, **Müzik**, **Düzen**, **Ayarlar**, **Hakkında** ve **Çıkış**'ı açar.
 
-![Telefonda ana sayfa: Duyuru ekle düğmesi, duyurular ve alttaki menü çubuğu](rehber/telefon-ana.png)
+![Telefonda ana sayfa: Duyuru ekle düğmesi, pano durumu ve alttaki menü çubuğu](rehber/telefon-ana.png)
 
 ![Telefonda Daha fazla menüsü: Turnuvalar, Müzik, Düzen, Ayarlar, Hakkında, Çıkış](rehber/telefon-menu.png)
 
