@@ -27,8 +27,8 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/ekran/yonetim.png" width="300" alt="Yönetim ana sayfası: duyuru ekle, duyurular, panonun canlı önizlemesi ve ekran durumu"></td>
-    <td align="center"><img src="docs/ekran/duzen.png" width="300" alt="Düzen sayfası: panonun kutuları, önizleme saati ve yayınla düğmesi"></td>
+    <td align="center"><img src="docs/ekran/yonetim.png" width="300" alt="Yönetim ana sayfası: duyuru ekle, pano durumu ve duyuru listesi"></td>
+    <td align="center"><img src="docs/ekran/duzen.png" width="300" alt="Düzen sayfası: panonun kutuları ve seçili kutunun ayarları"></td>
     <td align="center"><img src="docs/ekran/telefon.png" width="170" alt="Telefonda yönetim ana sayfası"></td>
   </tr>
   <tr>
@@ -57,11 +57,13 @@ Okulumuzun kantinindeki akıllı tahta bütün gün açık duruyordu ama ya boş
 ## Neler yapabilirsin?
 
 - Duyuru, fotoğraf, video, YouTube videosu, PDF ve sunuyu sırayla döndür; her birine tarih, gün ve saat aralığı ver.
-- Panoyu kutularla düzenle: sürükle, boyutlandır, yayınla. Bir kutu yalnız teneffüste ya da belirli saatlerde görünebilir.
+- Panoyu kutularla düzenle: sürükle, boyutlandır, kaydet. Bir kutu yalnız teneffüste ya da belirli saatlerde görünebilir.
 - Ders zili sayacı, saat, hava durumu ve okul sitesinden haberler kendiliğinden güncellenir.
-- Turnuva tablosu kur: kura, skor, yaklaşan maçlar ve son sonuçlar panoda.
-- Teneffüste müzik çal; ders başlayınca ya da sesli video çıkınca kendiliğinden susar.
+- Kayan yazıda neyin akacağını kaynak kaynak seç: duyurular, haberler, nöbetçi öğretmenler, sınavlar, etkinlikler, doğum günleri, hava.
+- Turnuva kur ya da hocanın bilgisayarındaki Turnuva Masası'ndan panoya gönder: grup tablosu, fikstür, eleme ağacı, gol krallığı, sıradaki maç, son sonuçlar, şampiyon.
+- Videonun sesini aç, içeriğe fon müziği ekle, müziği istediğin teneffüslerde çal; sesli video başlayınca müzik kendiliğinden susar.
 - Acil bir durumda tek düğmeyle bütün ekranı kapla.
+- İçerik deposunda dosya adıyla ve eklenme tarihiyle ara.
 - Yönetime tek şifreyle gir; yaptığını geri al, bütün kurulumu tek dosyayla yedekle.
 
 <details>
@@ -72,8 +74,9 @@ Okulumuzun kantinindeki akıllı tahta bütün gün açık duruyordu ama ya boş
 - Ders zili sayacı: hangi derste olunduğu, sonraki zile kalan süre
 - Dönen içerik: duyuru, fotoğraf, video, YouTube, PDF, sunu; fotoğrafta kadraj, videoda başlangıç ve bitiş kırpma
 - Duyuruda görselin yeri (üst, alt, sol, sağ, arka plan) ve renk seçimi
-- Kayan yazı ve acil duyuru
+- Kayan yazı (kaynaklar tek tek açılıp kapanır, sıralanır) ve acil duyuru
 - Turnuva: tek eleme, çift eleme, lig, grup + eleme; ağaç, turlara göre liste, yaklaşan maçlar, son sonuçlar
+- Turnuva Masası'ndan gelen turnuva: grup tabloları, fikstür, eleme ağacı, gol krallığı, kartlar, sıradaki maç, son sonuçlar, grup liderleri, şampiyon; görünümler her kutuya ayrı seçilir
 - Nöbetçi öğretmen, sınav takvimi, geri sayım, günün sözü, etkinlik, başarılar, doğum günleri, galeri, karekod
 - Her kutu boyutuna göre ayrı tasarlanmış görünüm; uzun yazı kesilmeden sığar
 - Ekrana dokunmak hiçbir şeyi değiştirmez
@@ -82,7 +85,11 @@ Okulumuzun kantinindeki akıllı tahta bütün gün açık duruyordu ama ya boş
 - Ana sayfada duyuru ekleme, panonun canlı önizlemesi ve ekran durumu
 - Düzen: kutuları taşı, boyutlandır, içeriğini ve görüneceği zamanı seç, taslak kaydet, yayınla
 - Takvim: hangi kutuda ne zaman ne döneceği
-- Teneffüs müziği ve ayrı fon müziği listesi, ses düzeyi, saat aralığı
+- Kaydedilmemiş değişiklik varsa sayfadan çıkarken sorar
+- Teneffüs müziği ve ayrı fon müziği listesi, hangi teneffüslerde çalacağı, ses düzeyi
+- Videonun sesi, içeriğe özel fon müziği, içeriğin hangi teneffüslerde görüneceği
+- İçerik deposunda arama ve tarihe göre süzme
+- Turnuva Masası ile okul ağından ya da yedek dosyasıyla turnuva aktarma
 - Okul adı, logo, konum, zil ve tahta saatleri
 - Geçmiş ve geri alma, tek dosyalık yedek ve geri yükleme
 - Telefon ve tablette rahat kullanılır
